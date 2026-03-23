@@ -1,0 +1,25 @@
+{
+  "name": "expresso",
+  "version": "1.0.0",
+  "description": "A lightweight Express.js clone built from scratch",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/test.ts",
+    "start": "node dist/test.js"
+  },
+  "keywords": ["express", "http", "server", "web", "framework", "node"],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "type": "module",
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}
